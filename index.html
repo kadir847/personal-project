@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdikadir - Personal Portfolio & Ebook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Abdikadir</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+    <li><a href="#school">School</a></li>
+                <li><a href="#ebook">Ebook</a></li>
+                <li><a href="#playground">Playground</a></li>
+    <li><a href="#contact">Contact</a></li>
+                <li><a href="#" id="alpha-btn" class="nav-link-special">🤖 Alpha</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Abdikadir</span></h1>
+    <p class="tagline">15-year-old Student from Kenya | Still I Rise International School</p>
+            <p class="hero-text">Welcome to my portfolio! I'm Abdikadir from Kenya, learning coding at Still I Rise International School. Check my projects and coding ebook!</p>
+            <div class="hero-buttons">
+                <a href="#school" class="btn btn-primary">About School</a>
+                <a href="#ebook" class="btn btn-secondary">Read Ebook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi! I'm Abdikadir, 15 years old from Kenya. I attend Still I Rise International School where I'm in MYP5 learning coding and web development.</p>
+                    <p>I love creating websites and sharing what I learn through my ebook. From Kenya with passion for tech!</p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Web Development</span>
+                        <span class="skill-tag">Writing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Section -->
+    <section id="school" class="section">
+        <div class="container">
+            <h2 class="section-title">Still I Rise International School</h2>
+            <div class="personal-story">
+                <p>For me, this school is more than just a place to study—it's a place that changed what I believe is possible.</p>
+                <p>We're located along Huruma Road in Mathare, and what makes us really special is that we're the first school in the world to offer the International Baccalaureate (IB) curriculum for free to refugees. I'm one of the students here, and I get to learn alongside others aged 10 to 18, coming from so many different backgrounds.</p>
+                <p>About half of us are refugees—from places like the Democratic Republic of Congo, Somalia, and South Sudan—and the rest are Kenyan students from families like mine who just needed a chance. Being here, you don't feel those differences in a negative way. Instead, you learn from each other, share stories, and grow together.</p>
+                <p>The school supports us in ways I didn't think were possible. We're given uniforms designed by Armani, we get two meals every day, health insurance through NHIF, and even transport to and from school. It means we can focus on learning without worrying about things that might have held us back before.</p>
+                <p>To me, this isn't just a school—it's a community. It's where I've found my voice, my confidence, and my dreams for the future.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ebook Section -->
+    <section id="ebook" class="section">
+        <div class="container">
+            <h2 class="section-title">My Ebook</h2>
+            <p class="section-subtitle">Read my book directly on this site</p>
+            
+            <div class="ebook-container">
+                <!-- Reading Progress Bar -->
+                <div class="reading-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <span class="progress-text" id="progress-text">Chapter 1 of 10</span>
+                </div>
+                
+                <div class="ebook-layout">
+                    <!-- Reader (Wide - Left) -->
+                    <div class="ebook-reader">
+                        <!-- Chapter Navigation -->
+                        <div class="chapter-nav">
+                            <button class="nav-btn" id="prev-chapter" disabled>← Previous</button>
+                            <span class="chapter-indicator" id="chapter-indicator">1 / 10</span>
+                            <button class="nav-btn" id="next-chapter">Next →</button>
+                        </div>
+                        
+                        <div class="chapter-content" id="chapter-1">
+                            <h3>Chapter 1: What is Programming?</h3>
+                            <p>Programming is telling a computer what to do using code. It's like giving step-by-step instructions to solve problems.</p>
+                            <p>Think of it like a recipe: ingredients (data) + instructions (code) = result (solution).</p>
+                            <p><strong>Try it:</strong> Open a text editor and type:</p>
+                            <pre><code>print("Hello, World!")</code></pre>
+                            <p>This prints "Hello, World!" to the screen. Simple, right?</p>
+                            <p>Key concepts: <strong>Variables</strong> store data (like boxes), <strong>Functions</strong> are reusable instructions.</p>
+                        </div>
+                        <div class="chapter-content hidden" id="chapter-2">
+                            <h3>Chapter 2: HTML Basics</h3>
+                            <p>HTML = HyperText Markup Language. It's the structure of webpages, like the skeleton of a house.</p>
+                            <p>Tags look like <tag>content</tag>. Examples:</p>
+                            <ul>
+                                <li><h1>Big title</h1></li>
+                                <li><p>Paragraph text</p></li>
+                                <li><a href="url">Link</a></li>
+                            </ul>
+                            <p><strong>Your first HTML page:</strong></p>
+                            <pre><code><!DOCTYPE html>
+<html>
+<head><title>My Page</title></head>
+<body>
+    <h1>Hello World!</h1>
+    <p>My first website!</p>
+</body>
+</html></code></pre>
+                            <p>Save as .html and open in browser!</p>
+                        </div>
+                        <div class="chapter-content hidden" id="chapter-3">
+                            <h3>Chapter 3: CSS Basics</h3>
+                            <p>CSS = Cascading Style Sheets. Makes HTML pretty! Controls colors, fonts, layout.</p>
+                            <p>Three ways to add CSS:</p>
+                            <ol>
+                                <li>Inline: <p style="color: red;">Red text</p></li>
+                                <li>Internal: <style> p { color: blue; } </style></li>
+                                <li>External: <link rel="stylesheet" href="style.css"></li>
+                            </ol>
+                            <p><strong>Example CSS:</strong></p>
+                            <pre><code>body {
+    font-family: Arial;
+    background-color: #f0f0f0;
+}
+h1 {
+    color: navy;
+}
+.btn {
+    background: blue;
+    color: white;
+    padding: 10px;
+}</code></pre>
+                            <p>Add to your HTML and watch it change! Next: JavaScript for interactivity.</p>
+                        </div>
+                        <!-- Chapter Navigation End -->
+                    </div>
+                    
+                    <!-- Table of Contents (Narrow - Right) -->
+                    <div class="ebook-nav">
+                        <h3>Table of Contents</h3>
+                        <ul class="chapter-list" id="chapter-list">
+                            <li><a href="#" class="chapter-link active" data-chapter="1">Chapter 1: What is Programming?</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="2">Chapter 2: HTML Basics</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="3">Chapter 3: CSS Basics</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="4">Chapter 4: HTML - Web Structure</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="5">Chapter 5: CSS - Make it Pretty</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="6">Chapter 6: Your First Complete Page</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="7">Chapter 7: JavaScript Basics</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="8">Chapter 8: Making Pages Interactive</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="9">Chapter 9: Responsive Design</a></li>
+                            <li><a href="#" class="chapter-link" data-chapter="10">Chapter 10: Your Coding Journey Begins!</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Playground Section -->
+    <section id="playground" class="section">
+        <div class="container">
+            <h2 class="section-title">Try It Yourself! 💻</h2>
+            <p class="section-subtitle">Write code and see the result instantly</p>
+            
+            <div class="playground-container">
+                <div class="editor-tabs">
+                    <button class="tab-btn active" data-tab="html">HTML</button>
+                    <button class="tab-btn" data-tab="css">CSS</button>
+                    <button class="tab-btn" data-tab="js">JavaScript</button>
+                    <button class="tab-btn" data-tab="result">Result</button>
+                </div>
+                
+                <div class="editor-panels">
+                    <div class="editor-panel active" id="html-panel">
+                        <textarea id="html-code" placeholder="<!-- Write your HTML here -->
+<h1>Hello World!</h1>
+<p>My first webpage</p>
+<button onclick='sayHello()'>Click Me</button>"></textarea>
+                    </div>
+                    <div class="editor-panel" id="css-panel">
+                        <textarea id="css-code" placeholder="/* Write your CSS here */
+body {
+    font-family: Arial;
+    background: #f0f9ff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}"></textarea>
+                    </div>
+                    <div class="editor-panel" id="js-panel">
+                        <textarea id="js-code" placeholder="// Write your JavaScript here
+function sayHello() {
+    alert('Hello from Abdikadir!');
+}
+
+// You can also use console.log
+console.log('Code is running!');"></textarea>
+                    </div>
+                    <div class="editor-panel" id="result-panel">
+                        <iframe id="result-frame"></iframe>
+                    </div>
+                </div>
+                
+                <div class="playground-actions">
+                    <button class="run-btn" id="run-code">▶ Run Code</button>
+                    <button class="reset-btn" id="reset-code">↺ Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>I'd love to hear from you! Whether you have a question, want to collaborate, or just want to say hello.</p>
+                <div class="contact-links">
+                    <a href="mailto:your@email.com" class="contact-link">📧 Email</a>
+                    <a href="#" class="contact-link">💼 LinkedIn</a>
+                    <a href="#" class="contact-link">🐙 GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Abdikadir. All rights reserved. | Made with ❤️ from Kenya</p>
+    </footer>
+
+    <!-- Alpha AI Chatbot -->
+    <div id="alpha-chat" class="chat-container">
+        <div class="chat-header">
+            <span>🤖 Hi! I'm Alpha, your friendly AI assistant!</span>
+            <button id="close-alpha">&times;</button>
+        </div>
+        <div id="alpha-messages" class="chat-messages"></div>
+        <div class="chat-input-container">
+            <input type="text" id="alpha-input" placeholder="Ask me anything about this website...">
+            <button id="alpha-send">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

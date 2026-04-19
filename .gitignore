@@ -1,0 +1,16 @@
+# Dependencies
+# (none needed for plain HTML/CSS/JS project)
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
